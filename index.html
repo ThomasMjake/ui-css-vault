@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UI CSS Vault — Component Library by ThomasMjake</title>
+  <meta name="description" content="Curated, modular CSS & HTML UI components with shared Light/Dark design tokens.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="shared/tokens.css">
+  <link rel="stylesheet" href="assets/showcase.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand">
+        <span class="brand-badge" aria-hidden="true"></span>
+        <span>ui-css-vault</span>
+      </a>
+      <div class="header-actions">
+        <a class="btn" href="https://github.com/ThomasMjake/ui-css-vault" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <button class="btn" id="themeToggle" type="button" aria-label="Toggle Light/Dark theme">Light Mode</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <span class="hero-eyebrow">MODULAR CSS &amp; UI LIBRARY</span>
+      <h1>UI CSS Vault</h1>
+      <p>
+        Kho component HTML/CSS/JS tái sử dụng, chuẩn hóa sẵn Design Tokens (`shared/tokens.css`) và Light/Dark Mode để dùng nhanh cho các dự án web sau này.
+      </p>
+    </section>
+
+    <nav class="filter-bar" aria-label="Filter components by category">
+      <button class="filter-btn is-active" type="button" data-filter="all">All (5)</button>
+      <button class="filter-btn" type="button" data-filter="navigation">Navigation</button>
+      <button class="filter-btn" type="button" data-filter="auth">Auth &amp; Forms</button>
+      <button class="filter-btn" type="button" data-filter="cards">Cards</button>
+      <button class="filter-btn" type="button" data-filter="hero">Hero &amp; Layout</button>
+    </nav>
+
+    <section class="grid" id="componentGrid">
+
+      <article class="card" data-category="navigation">
+        <div>
+          <div class="card-meta">
+            <span class="tag">navigation</span>
+            <span class="tag">CSS</span>
+          </div>
+          <h2>Collapsible Sidebar</h2>
+          <p>Hover-expandable left sidebar with grouped icon links and bottom profile footer.</p>
+        </div>
+        <div class="card-actions">
+          <a class="btn btn-primary" href="components/sidebar/index.html" target="_blank" rel="noopener noreferrer">Live Preview</a>
+          <a class="btn" href="https://github.com/ThomasMjake/ui-css-vault/tree/main/components/sidebar" target="_blank" rel="noopener noreferrer">Source</a>
+        </div>
+      </article>
+
+      <article class="card" data-category="auth">
+        <div>
+          <div class="card-meta">
+            <span class="tag">auth</span>
+            <span class="tag">HTML / CSS / JS</span>
+          </div>
+          <h2>Auth Modal (Login &amp; Register)</h2>
+          <p>Popup login/signup modal with password visibility toggle and smooth form switching.</p>
+        </div>
+        <div class="card-actions">
+          <a class="btn btn-primary" href="components/auth-modal-lrf/index.html" target="_blank" rel="noopener noreferrer">Live Preview</a>
+          <a class="btn" href="https://github.com/ThomasMjake/ui-css-vault/tree/main/components/auth-modal-lrf" target="_blank" rel="noopener noreferrer">Source</a>
+        </div>
+      </article>
+
+      <article class="card" data-category="hero">
+        <div>
+          <div class="card-meta">
+            <span class="tag">hero</span>
+            <span class="tag">CSS</span>
+          </div>
+          <h2>Navbar &amp; Hero Layout</h2>
+          <p>Fixed top navigation bar paired with a full-viewport centered hero section and CTA buttons.</p>
+        </div>
+        <div class="card-actions">
+          <a class="btn btn-primary" href="components/navbar-hero/index.html" target="_blank" rel="noopener noreferrer">Live Preview</a>
+          <a class="btn" href="https://github.com/ThomasMjake/ui-css-vault/tree/main/components/navbar-hero" target="_blank" rel="noopener noreferrer">Source</a>
+        </div>
+      </article>
+
+      <article class="card" data-category="cards">
+        <div>
+          <div class="card-meta">
+            <span class="tag">cards</span>
+            <span class="tag">CSS</span>
+          </div>
+          <h2>Profile Card</h2>
+          <p>Compact personal profile card with avatar ring, role subtitle, social links, and action buttons.</p>
+        </div>
+        <div class="card-actions">
+          <a class="btn btn-primary" href="components/profile-card/index.html" target="_blank" rel="noopener noreferrer">Live Preview</a>
+          <a class="btn" href="https://github.com/ThomasMjake/ui-css-vault/tree/main/components/profile-card" target="_blank" rel="noopener noreferrer">Source</a>
+        </div>
+      </article>
+
+      <article class="card" data-category="hero">
+        <div>
+          <div class="card-meta">
+            <span class="tag">hero</span>
+            <span class="tag">CSS</span>
+          </div>
+          <h2>Video Background Hero</h2>
+          <p>Full-screen looping video hero with responsive fluid typography (`clamp()`) and overlay.</p>
+        </div>
+        <div class="card-actions">
+          <a class="btn btn-primary" href="components/video-hero/index.html" target="_blank" rel="noopener noreferrer">Live Preview</a>
+          <a class="btn" href="https://github.com/ThomasMjake/ui-css-vault/tree/main/components/video-hero" target="_blank" rel="noopener noreferrer">Source</a>
+        </div>
+      </article>
+
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      © 2026 Trần Hoàng Phú (<a href="https://github.com/ThomasMjake" target="_blank" rel="noopener noreferrer">ThomasMjake</a>) · UI CSS Vault
+    </div>
+  </footer>
+
+  <script>
+    const root = document.documentElement;
+    const toggleBtn = document.getElementById('themeToggle');
+    const savedTheme = localStorage.getItem('ui-vault-theme');
+    if (savedTheme === 'light' || savedTheme === 'dark') {
+      root.setAttribute('data-theme', savedTheme);
+    }
+
+    function syncThemeLabel() {
+      const isDark = root.getAttribute('data-theme') === 'dark';
+      toggleBtn.textContent = isDark ? 'Light Mode' : 'Dark Mode';
+    }
+    syncThemeLabel();
+
+    toggleBtn.addEventListener('click', () => {
+      const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      root.setAttribute('data-theme', next);
+      localStorage.setItem('ui-vault-theme', next);
+      syncThemeLabel();
+    });
+
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('#componentGrid .card');
+    filterButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach((b) => b.classList.remove('is-active'));
+        btn.classList.add('is-active');
+        const filter = btn.dataset.filter;
+        cards.forEach((card) => {
+          const match = filter === 'all' || card.dataset.category === filter;
+          card.classList.toggle('is-hidden', !match);
+        });
+      });
+    });
+  </script>
+</body>
+
+</html>
